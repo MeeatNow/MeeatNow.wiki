@@ -46,7 +46,7 @@
      hostName     String
      openLink     String
      meetingDate  String       ->     패턴 : yyyy-MM-dd (ex: "2020-03-05")
-     location     Location     ->     { latitude  Double,  longitude Double }
+     location     Location     ->     { latitude  Number(double형),  longitude Number(double형)}
 }
 ```
 ※ response json 명세( 서버 <- 안드 )
@@ -57,7 +57,7 @@
      hostName     String
      openLink     String
      meetingDate  String       ->     패턴 : yyyy-MM-dd (ex: "2020-03-05")
-     location     Location     ->     { latitude  Double,  longitude Double }
+     location     Location     ->     { latitude  Number(double형),  longitude Number(double형)}
 }
 ```
 
@@ -65,7 +65,7 @@
 (직접적인 url 없음)
 ```
 {
-     latitude     Long
-     longitude    Long
+     latitude     Number(double형)
+     longitude    Number(double형)
 }     
 ```
