@@ -4,6 +4,7 @@
 - 서버포트는 8080 으로 개발 -> `localhost:8080`으로 시작하면됨.
 - 특별한 경우를 제외하고 url패턴은 `/(도메인)/(행위)`이다 
     >ex) /user/insert 는 유저를 추가한다.
+
 # User
 
 **1. insert**: [post]  `/user/insert` + request json (아래 참고)
