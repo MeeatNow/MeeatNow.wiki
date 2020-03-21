@@ -1,4 +1,4 @@
-# POSTMAN에 doc로 저장해놓음
+# 사용예시, json명세는 POSTMAN에 doc로 저장돼있습니다.
 > https://documenter.getpostman.com/view/6436497/SzS7RmaE?version=latest#intro
 
 ## 공통
