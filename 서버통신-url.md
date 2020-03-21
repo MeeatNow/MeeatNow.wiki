@@ -1,3 +1,6 @@
+# POSTMAN에 doc로 저장해놓음
+> https://documenter.getpostman.com/view/6436497/SzS7RmaE?version=latest#intro
+
 ## 공통
 - 모든 데이터는 json으로 유지하며 송수신 할때만 string으로 바꿈.
 - json명세는 도메인(user, loby, location) 별 가장 아래에 있음.
