@@ -30,7 +30,7 @@
 }
 ```
 
-# ~Loby~ 아직 참고X
+# Loby
 
 **1. insert**: [post] `/loby/insert` + request json
 
