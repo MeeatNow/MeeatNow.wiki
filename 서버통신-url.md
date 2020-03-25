@@ -1,4 +1,4 @@
-# 사용예시, json명세는 POSTMAN에 doc로 저장돼있습니다.
+## 사용예시, json명세는 POSTMAN에 doc로 저장돼있습니다.
 > https://documenter.getpostman.com/view/6436497/SzS7RmaE?version=latest#intro
 
 ## 공통
@@ -7,9 +7,8 @@
 - 서버포트는 8080 으로 개발 -> `localhost:8080`으로 시작하면됨.
 - 모든 findAll은 내림차순(나중에 등록된 것 부터 나열됨)으로 조회됨. 커스터마이징 필요하면 얘기해주세요
 - 특별한 경우를 제외하고 url패턴은 `/(도메인)/(행위)`이다 
-    >ex) /user/insert 는 유저를 추가.
 
-# User
+# User(유저)
 
 **1. insert**: [post]  `/user/insert` + request json (아래 참고)
 
@@ -25,12 +24,15 @@
 ※ request json 명세( 안드 -> 서버 )
 ```
 {
-     email     String     -> 반드시 문자'@'가 들어가야함
-     name      String
+                                          *는 필수입니다
+    *email(사용자 이메일)      String     -> 반드시 문자'@'가 들어가야함
+     name(사용자 이름)         String
 }
 ```
 
-# Loby
+# Loby(오픈링크로 들어가기 전 단계)
+![image](https://user-images.githubusercontent.com/30483337/77528584-8feb3c80-6ed1-11ea-91de-a3ff6c069099.png)
+> 오픈채팅 참여를 누르면 오픈채팅주소를 보여주는 창을 보여줍니다. 이 창을 Loby라 합니다.
 
 **1. insert**: [post] `/loby/insert` + request json
 
@@ -44,14 +46,15 @@
 
 **5. delete**: [post] `/loby/delete/숫자`
 
-※ request json 명세( 안드 -> 서버 )
+※ request json 명세( 안드 -> 서버 )   
 ```
 {
-     title        String
-     hostName     String
-     openLink     String
-     meetingDate  String       ->     패턴 : yyyy-MM-dd (ex: "2020-03-05")
-     location     Location     ->     { latitude  Number(double형),  longitude Number(double형)}
+                                               *는 필수입니다
+    *title(로비 방 제목)          String     
+    *hostName(로비 개설자)        String
+     openLink(오픈링크 url)       String
+    *meetingDate(만나는 날짜)     String       ->   패턴 : yyyy-MM-dd (ex: "2020-03-05")
+     location(음식점 위치)        Location     ->   { latitude  Number(double형), longitude Number(double형)}
 }
 ```
 ※ response json 명세( 서버 <- 안드 )
@@ -61,8 +64,8 @@
      title        String
      hostName     String
      openLink     String
-     meetingDate  String       ->     패턴 : yyyy-MM-dd (ex: "2020-03-05")
-     location     Location     ->     { latitude  Number(double형),  longitude Number(double형)}
+     meetingDate  String       ->  패턴 : yyyy-MM-dd (ex: "2020-03-05")
+     location     Location     ->  { id  Number(double형), latitude  Number(double형), longitude Number(double형)}
 }
 ```
 
