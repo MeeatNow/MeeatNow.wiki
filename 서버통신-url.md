@@ -1,5 +1,5 @@
 ## 사용예시, json명세는 POSTMAN에 doc로 저장돼있습니다.
-> https://documenter.getpostman.com/view/6436497/SzS7RmaE?version=latest#intro
+> https://web.postman.co/collections/6436497-8b4989ce-74e6-4471-a649-c26c6f3d9685?version=latest&workspace=15049bbf-7fb2-4065-860b-f52adc49f3f4
 
 ## 공통
 - 모든 데이터는 json으로 유지하며 송수신 할때만 string으로 바꿈.
