@@ -8,9 +8,11 @@
     > 에러로그  ![image](https://user-images.githubusercontent.com/30483337/78393532-fd5f4180-7624-11ea-8753-67b9c9dd77ee.png)
     > 찾아본DOC  ![image](https://user-images.githubusercontent.com/30483337/78393775-71014e80-7625-11ea-8a82-f76a190a2540.png)
 
+
 # Procfile 위치, 네이밍
 찾아본 DOC  
 ![image](https://user-images.githubusercontent.com/30483337/78374468-d42fb880-7606-11ea-810e-06168b6a7bcb.png)
+
 
 # clearDB 설정 시퀀스
 1. cleardb add-on (설명은 스킵. 대시보드 or CLI로 할 수 있음.)
@@ -34,6 +36,7 @@
 ### username, password (url 알아내면 다 안거임.)
 db url 의미:  `mysql://사용자 이름 : 암호 @ 호스트 / 데이터베이스?reconnect=true`
 에서 찾아써라.
+
 
 # `application.properties` db정보 수정     
 java config를 이용해도 되지만 추가하는 코드가 짧고, 통일성을 위해 properties에 작성했음.
